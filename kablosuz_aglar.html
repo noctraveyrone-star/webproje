@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kablosuz Ağlar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="doyalarArası.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="bg-white shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container">
+            <a class="navbar-brand" href="ag_protokolleri.html">
+                <img src="assets/img/logo.png" alt="Logo" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Anasayfa</a></li>
+                    <li><a href="ag_protokolleri.html" class="nav-link ag-protokolleri"><i class="fas fa-network-wired"></i> Ağ Protokolleri</a></li>
+                    <li><a href="ag_guvenligi.html" class="nav-link ag-guvenligi"><i class="fas fa-shield-alt"></i> Ağ Güvenliği</a></li>
+                    <li><a href="ag_topolojileri.html" class="nav-link ag-topolojileri"><i class="fas fa-project-diagram"></i> Ağ Topolojileri</a></li>
+                    <li><a href="kablosuz_aglar.html" class="nav-link kablosuz-aglar"><i class="fas fa-wifi"></i> Kablosuz Ağlar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="contact-box" onclick="openForm()">
+        <p>Bize Ulaşın</p>
+    </div>
+
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                <div class="row">
+                    <div class="col-md-6 form-group">
+                        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 form-group mt-3 mt-md-0">
+                        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-group mt-3">
+                    <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group mt-3">
+                    <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <div class="text-center"><button type="submit">Mesaj Gönder</button></div>
+            </form>
+        </div>
+    </div>
+
+    <main class="container my-4">
+        <div class="row">
+            <div class="col-lg-8">
+                <div id="konu-basligi">
+                    <h1>Kablosuz Ağlar</h1>
+                </div>                
+                <img src="assets/img/network11-770x470.jpg.webp" alt="Main Image" class="img-fluid mb-3">
+                <p>Kablosuz ağ sistemi, hayatımızı kolaylaştırırken kimi zaman bir tehdit olarak karşımıza çıkmaktadır. Evlerde ve iş yerlerinde yaygın olarak kullanılan kablosuz ağları kullanan kişiler bağlı oldukları cihazlarda işlem yaptığında kullanıcı verilerinin güvende olmadığını düşünebilirler. Siber saldırılarıgrn ve tehditlerin yaygınlaştığı bilişim alanında kullanıcılar internete bağlandıkları kablosuz ağların güvenliğini sağlamak için arayışlara girmektedirler. Kablosuz ağların tehdit olmadığını düşünebilirsiniz fakat durum o kadar da parlak değil. <strong>kablosuz ağ nedir,kablosuz ağ güvenliği nasıl sağlanır</strong></p>
+                <h2 id="content1">Kablosuz Ağ Nedir?</h2>
+                <p><strong>Kablosuz ağ güvenliği </strong>için yapmanız gerekenleri anlatmadan önce kablosuz ağların ne olduğundan bahsedelim. Kablosuz ağ nedir? Radyo frekanslarını kullanan kablosuz ağlar, kablosuz ağ uyumu olan tüm bilgisayar, 
+                    cep telefonu, tablet ve tüm elektronik cihazların internete bağlanmasını sağlayan sistem bütünüdür. WLAN, kablosuz bağlantıların oluşturduğu ağı temsil ederken Wi-Fi ise bu ağı oluşturmak için kullanılan teknolojidir. Kurulumu 
+                    oldukça kolaydır ve bağlantı için kablo gerektirmediği için kablosuz ağlar oldukça yaygın kullanılmaktadır. Ev ve iş yerlerinin yanında kafe, otel, havalimanı gibi pek çok alanda kablosuz ağ tercih edilmektedir. Kablosuz ağlar kullanım kolaylığı sağlamasına rağmen bazı güvenlik risklerini de beraberinde getirmektedir. Kablosuz ağlarla oluşabilecek riskleri ve nasıl güvenlik önlemi alabilirsiniz, yakından bakalım.</p>
+                <img src="assets/img/Wireless-1024x819.jpg" alt="Main Image" class="img-fluid mb-3">
+                
+                <h2 id="content2">Kablosuz Teknolojiler</h2>
+                <p>Kablosuz iletişim, kablolu iletişimin yanı sıra bir noktadan başka bir noktaya kablo hattı kullanmadan veri, ses veya görüntü taşınmasına denir. Buna göre kablosuz iletişimi kablolu iletişimden ayıran önemli nokta, iletim ortamı olarak havanın kullanılmasıdır.</p>
+                <p>Modern kablosuz iletişim, Heinrich Rudolph Hertz’in radyo dalgası olarak bilinen elektromanyetik dalgaları keşfetmesiyle 1800’lü yılların sonunda başlar. Guglielmo Marconi 1901 yılında radyo dalgalarını kullanarak Atlantik Okyanusu’nun karşısına kablosuz telgraf ile mesaj göndermiştir. 1920’de radyo, telgraf ve radyo telefonlar kullanılmaya başlanmıştır.</p>
+                <p>1940’lı yıllarda yapılan gelişmiş radar sistemiyle kısa dalga boyları kullanılarak radyo mesajlarının taşınması gerçekleşmiştir. Dalga boyu küçük olan bu dalgalar günümüzde mikrodalga olarak bilinir. Mikrodalgalar, daha çok bilgiyi daha büyük hızla ve daha güvenilir taşımayı mümkün kılar. Daha sonra geliştirilen “Spread spectrum(dağınık spektrum)” teknolojisi ile veriler daha güvenli olarak taşınmaya başlanmıştır. 1950’li yıllarda radyo tabanlı “paging system” ile radyo teknolojisi kullanarak kıtalar arasında ses ve telgraf alışverişi gerçekleştirilir.</p>
+                <p>983 yılında hücresel telefonların çıkması ile kablosuz ağ teknolojileri kullanıp gruplar hâlinde bilgisayarların birbirlerine bağlanması için yeni sistemler geliştirilir. Bununla birlikte “IEEE” standartları ortaya çıkar.</p>
+                <p>Her yeni teknolojinin gelişmesiyle kişilerin yaşama şekillerini değiştiren ilerlemeler meydana gelmiş. Bu bağlamda günümüzde kablosuz erişim teknolojisi ile çalışan taşınabilir bilgisayar, masaüstü bilgisayar, el bilgisayarı, kişisel sayısal yardımcı (PDA- Personel Digital Assistant), cep telefonu, kalemli bilgisayar ve çağrı cihazları gibi aygıtlar kullanılır hâle gelmiştir.</p>
+                <img src="assets/img/Resim2-620x381.png" alt="Main Image" class="img-fluid mb-3">
+
+                <h2 id="content3">Kızılötesi</h2>
+                <p>Kızılötesi (IR: Infrared), nispeten daha düşük seviyeli bir enerji olup duvar veya diğer nesnelerden geçemez. Radyo frekanslarıyla değil ışık darbeleriyle çalışır. Bu nedenle veri iletiminin olması için iki cihazın birbirini görmesi gerekir. Kişisel Sayısal Yardımcı (PDA), kişisel bilgisayar, uzaktan kumanda aygıtları gibi aygıtlar arasında bağlantı kurmak amacıyla kullanılabilir. 
+                    Kızılötesi Doğrudan Erişim (IrDA) bağlantı noktası olarak bilinen özel bir iletişim bağlantı noktası, aygıtlar arasında bilgi alışverişi yapılmasını sağlamak için kızılötesi bağlantısı kullanır. Kızılötesi ile cihazlar arasında yalnızca birebir bağlantı gerçekleştirilebilir ve 900 MHz hızında veri iletimi gerçekleştirilebilir.</p>
+                <p>Düşük güç tüketimi, radyo dalgalarından etkilenmemesi, kapalı ortamlarda izinsiz dinlemeye ve bozucu etkilere karşı tam bir güvenlik sağlaması ve herhangi bir lisans gerektirmemesi kızılötesi teknolojinin avantajlarıdır. Dezavantajları ise iletişim mesafesinin kısa olması (10-15 m), sinyallerin katı cisimleri geçememesi ve hava şartlarından etkilenmesidir.</p>
+                
+                <h2 id="content4">Radyo Frekansı</h2>
+                <p>Radyo frekansı (RF) dalgaları duvarlardan ve diğer nesnelerden geçerek kızılötesinden daha geniş bir aralık kullanır.
+                    RF bantlarının belirli alanları kablosuz yerel alan ağ (WLAN), kablosuz telefon ve bilgisayar çevresel aygıtları gibi lisanssız aygıtların kullanımına ayrılmıştır. Bu alanlar, 900 MHz, 2.4 GHz ve 5 GHzfrekans aralıklarındadır.</p>
+                <p>2.4 GHz ve 5 GHz bantları kullanan teknolojiler, çeşitli IEEE( Elektrik Elektronik Mühendisleri Enstitüsü) 802.11 standartlarına uygun modern kablosuz LAN teknolojileridir. Bunlar daha yüksek güç düzeyinde iletim sağlayıp daha geniş aralık sunarak bluetooth teknolojisinden ayrılır.</p>
+                <img src="assets/img/Resim1.png" alt="Main Image" class="img-fluid mb-3">
+
+                <h2 id="content5">Kablosuz Ağ Çeşitleri</h2>
+                <p>Kablosuz ağlar kullanım amaçları ve büyüklüklerine dört kategoriye göre ayrılmıştır fakat kablosuz ağların kablolu ağlar gibi net bir biçimde tanımlanmış sınırları yoktur. Kablosuz iletimin aralığı birçok etmene bağlı olarak değişiklik göstermektedir. Hava koşulları ve girişimler kablosuz ağın kapsamını büyük ölçüde değiştirebilir.</p>
+
+                <h2 id="content6">Kablosuz Kişisel Alan Ağ</h2>
+                <p><strong>Kişisel alan ağı </strong> (İngilizce: Personal Area Network) bir bilgisayar ağı sistemidir. Günümüzde bir endüstri standardıdır.</p>
+                <p>Bir kişisel alan ağı kişisel dijital asistanların ve telefonların da dahil olduğu bilgisayar aygıtları arasında iletişim için kullanılan bilgisayar ağıdır. Bir PAN genellikle birkaç metre mesafededir. PAN'lar, internet veya daha yüksek seviyeli ağa bağlanmak için veya kişinin kendi kişisel aygıtları arasında iletişim için kullanılır.
+                    Kişisel alan ağlarında <a href="https://tr.wikipedia.org/wiki/Firewire"> Firewire </a>ve <a href="https://tr.wikipedia.org/wiki/USB">USB</a>gibi bilgisayar kablosu kullanılır. Bir kablosuz kişisel alan ağı IrDA, bluetooth, kablosuz USB, Z-Wave ve ZigBee gibi kablosuz ağ teknolojileri ile yapılır.</p>
+                <p>Bilgisayar aygıtları arasında iletişimi kurmak için kullanılan ağdır.Bunlar telefon, kişisel dijital asistanlar gibi kişiye yakın bulunurlar.Bu cihazlar söz konusu kişiye ait olabilir ya da olmayabilir. PAN'ın menzili birkaç metredir. PAN kişisel aygıtların birbirleriyle haberleşmelerinin yanı sıra, Internet veya bir yüksek düzeydeki ağa bağlantı gerçekleştirmek için de kullanılabilir. Kişisel alan ağları USB ve FireWire gibi veri yollarıyla kablolu kurulabilir.
+                    Kablosuz bir kişisel alan ağı da <a href="https://tr.wikipedia.org/wiki/IrDA">IrDA</a>, Bluetooth, <a href="https://tr.wikipedia.org/w/index.php?title=UWB&action=edit&redlink=1">UWB</a>, <a href="https://tr.wikipedia.org/w/index.php?title=Z-Wave&action=edit&redlink=1">Z-Wave</a> ve <a href="https://tr.wikipedia.org/wiki/ZigBee">ZigBee</a> gibi ağ teknolojileriyle kurulabilir.</p>
+                <img src="assets/img/Data_Networks_classification_by_spatial_scope.svg.png" alt="Main Image" class="img-fluid mb-3">
+                <p>Bir Bluetooth PAN'a piconet denir ve en fazla 8 tane master-slave ilişkisinde bulunan cihazdan oluşabilir. <a href="https://tr.wikipedia.org/w/index.php?title=Piconet&action=edit&redlink=1">Piconete</a> bağlanan ilk Bluetooth cihazı master olur ve bu cihaz ile haberleşecek diğer bütün cihazlar da slave durumdadır. Piconetin ortalama menzili 10 metre olmasına rağmen, ideal koşullar altında bu menzil 100 metreye kadar çıkabilir.En son yeniliklerle Bluetooth antenleri, söz edilen menzilleri aşmaya izin verecek şekilde tasarlandı. 
+                    DEF CON 12'de, "Flexilis" olarak bilinen bir grup uzman programcı 2 Bluetooh cihazını 800 metreden daha uzak bir mesefade birbirine bağladı. Antenle beraber teleskop ve Yagi anteni kullandılar.Bunların hepsi ise bir tüfek dipciğine sabitlendi. Bir kablo yardımıyla anten bilgisayardaki Bluetooth kartına bağlandı. Daha sonra bunun adını "BlueSniper" koydular. Skinplex de bir diğer PAN teknolojisidir, insan cildine yakın olan kapasitif alan üzerinden iletim sağlar.
+                    Skinplex insan vücudundan bir metreden fazla uzaklıkta bulunan cihazları bile fark edip, iletişim kurabilir. Bu teknoloji kapı kilitlerinin kontrolünde ve üstü açılabilir araçların parazit koruma sistemlerinde şu anda kullanılıyor.</p>
+                
+                <h2 id="content7">Kablosuz Yerel Alan Ağ</h2>
+                <p>Kablosuz yerel alan ağ (WLAN: Wireless Local Area Network ), iki yönlü geniş bant veri iletişimi sağlayan, iletim ortamı olarak kablo yerine Radyo Frekansı (RF) veya Kızılötesi (IR) ışınları kullanan ve bina, kampüs gibi sınırlı alanda çalışan iletişim ağlarıdır.Kablosuz yerel alan ağları genellikle kablolu yerel alan ağın sınırlarını genişletmek için kullanılır. Bu ağlar IEEE 802.11 standartlarına göre çalışır. 
+                    Kablosuz <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fshiftdelete.net%2Fwlan-nedir-avantajlari-ve-dezavantajlari&psig=AOvVaw3NIfh1h6QKbeOG5uRyYASR&ust=1736334141614000&source=images&cd=vfe&opi=89978449&ved=0CBcQjhxqFwoTCJCE_P2644oDFQAAAAAdAAAAABAR">LAN (WLAN)</a> sistemleri kullanıcılara kablosuz geniş bant internet erişimi, sunucu üzerindeki uygulamalara ulaşım, aynı ağa bağlı kullanıcılar arasında elektronik posta hizmeti ve dosya paylaşımı gibi çeşitli imkânlar sağlamaktadır.</p>
+                <p>Kablosuz LAN sistemlerinin mesafesi 25-100 metre civarındadır. Dünyada yaygın olarak kullanılan iki tür kablosuz LAN teknolojisi mevcuttur. Bunlardan birisi Amerika tabanlı IEEE 802.11x, diğeri ise Avrupa tabanlı HiperLAN sistemleridir.</p>
+                <img src="assets/img/WLAN-Nedir-Avantajlari-ve-dezavantajlari-2.jpg" alt="Main Image" class="img-fluid mb-3">
+                <p>Kablosuz yerel alan ağları Avrupa düzenlemelerinde RLAN (Radio Local Area Networks-Telsiz yerel alan ağları), ABD ve birçok ülkede Wi-Fi (Wireless FidelityKablosuz bağımlılık), Wireless Local Area Networks, WLAN olarak isimlendirilir.</p>
+                <p>Kablolu LAN’ların tüm özelliklerine sahip olan kablosuz LAN sistemleri kablolu ağların devamı ya da alternatifi olarak kullanılmaktadır. Kablosuz LAN sistemleri işletmeler, kafeler, kütüphaneler, okullar ve kampüs gibi birçok alanda bireysel kullanıcılara ağa bağlanma imkânı sağlamaktadır.</p>
+                <ul>
+                    <li><strong>Hareketlilik:</strong>: Kablosuz LAN sisteminde bilgisayarları sabitlemeye ihtiyaç duyulmaz. Dolayısıyla kullanıcıların hareket özgürlüğü sağlanır ve iş verimliliği artar.</li>
+                    <li><strong>Kurulum hızı ve esnekliği:</strong>Kablolu LAN kurulumundan önce gerekli olan kablolama planı ve kablolama işlemi için belli bir zaman harcanır. Kablosuz WLAN sisteminde bu işlemlere gerek olmadığı için zamandan tasarruf edilmiş olup sistemin kurulumu hızlandırılmış olur. Ayrıca kablo çekmenin zor olduğu yerlerde ağa kolay erişim imkânı sağlar.</li>
+                    <li><strong>Düşük maliyet:</strong>Kablosuz ağlar kurulacak sisteme göre değişmekle birlikte genellikle kablolu ağlara göre daha düşük maliyetlidir. Çünkü kablo maliyeti ve kablolama işçiliği ücreti yoktur.</li>
+                    <li><strong>Ölçeklenebilirlik:</strong>Kullanıcı sayısının sabit olmadığı ortamlarda (kampüs, kütüphane, restoran, konferans salonu vb.) her yerden internet erişimi sağlanabilir. Sisteme kullanıcıların katılımı sırasında ilave malzeme ve iş yükü gerektirmediğinden istenilen sayıda ağ genişletilebilir.</li>
+                </ul>
+                <p>binalar arasında;</p>
+                <ul>
+                    <li>11Mbpshızındahızlı bağlantılarla kablolu ağlara alternatif olmaktadır.</li>
+                    <li>Sabitiletişim/bakım giderleri en az düzeydedir.</li>
+                    <li>128bitşifreleme ile iletişim güvenliği sağlar.</li>
+                    <li>Dağınık yapıya sahip işletmeler veya kampüsler için binalar arası kablosuz bağlantı gerçekleştirilebilir.</li>
+                </ul>
+
+                <h2 id="content8">Kablosuz Metropol Alan Ağ</h2>
+                <p>Bir şehri kapsayacak şekilde yapılandırılmış iletişim ağlarına veya birbirinden uzak yerlerdeki yerel bilgisayar ağlarının birbirleri ile bağlanmasıyla oluşturulan ağlara Metropol Alan Ağları (MAN) denilmektedir. Metropol alan ağlarda (MAN) ve geniş alan ağlarda (WAN) genellikle kiralık hatlar veya telefon hatları kullanılmaktadır. Bu tür alanlarda kablo yerine uydu veya RF iletişim teknolojileri kullanılması durumunda Kablosuz Metropol Alan Ağları (WMAN: Wireless Metropol Alan Ağ) olarak isimlendirilmektedir.</p>
+                <p>Kablosuz MAN’lar çok sayıda şubesi bulunan kurum ve büyük şirketler ile dağınık yerleşime sahip üniversiteler gibi yapılarda yaygın olarak kullanılmaktadır. IEEE 802.16 standardı WMAN için geliştirilmektedir. IEEE 802.16 standardı günümüzde WIMAX (Worldwide Interoperability for Microwave Access- mikrodalga erişim için dünya çapında birlikte çalışabilirlik) olarak isimlendirilmektedir.</p>
+                <img src="assets/img/wpn.jpg" alt="Main Image" class="img-fluid mb-3">
+                <p>Resim 1.5: Kablosuz metropol alan ağı (WMAN) Kablosuz MAN’lar çok sayıda şubesi bulunan kurum ve büyük şirketler ile dağınık yerleşime sahip üniversiteler gibi yapılarda yaygın olarak kullanılmaktadır. IEEE 802.16 standardı WMAN için geliştirilmektedir. IEEE 802.16 standardı günümüzde WIMAX (Worldwide Interoperability for Microwave Access- mikrodalga erişim için dünya çapında birlikte çalışabilirlik) olarak isimlendirilmektedir.</p>
+                
+                <h2 id="content9">Kablosuz Geniş Alan Ağ</h2>
+                <p>4. Kablosuz Geniş Alan Ağ Bir ülke ya da dünya çapında yüzlerce veya binlerce kilometre mesafe arasında kablosuz iletişimi sağlayan ağlara “Kablosuz Geniş Alan Ağ (WWAN: Wireless Wide Area Network)” denilmektedir. En iyi örneği cep telefonu şebekeleridir. Bu ağlar, Kod Bölmeli Çoklu Erişim (CDMA) veya Mobil İletişim için Küresel Sistem (GSM) gibi teknolojileri kullanır ve genellikle kamu kurumları tarafından düzenlenir.</p>
+                <ul>Mobil telefon teknolojileri şunlardır:
+                    <ul><strong>(1. Nesil teknolojiler)</strong>: İlk nesil kablosuz ağ standartlarına verilen isimdir. 1G teknolojisinde analog veri bağlantısı kullanılmıştı fakat bazı olumsuzlukları vardı. 1G teknolojisinde isteyen herkes görüşmeleri dinleyebiliyordu. Çevresel etmenlere karşı direnç gösteremediği için çok çabuk bağlantı kopabiliyordu. Ayrıca 1G teknoloji veri aktarımına olanak sağlamıyordu. Bu sorunlara rağmen geniş kapsama alanı, yeterli iletişim kapasitesi, dolaşım ve hücreler arası geçiş desteğiyle 1980’li yıllarda gayet kullanışlı bir iletişim sistemi olmuştur.</ul>
+                </ul>
+                <ul>
+                    <strong>2G(2. Nesil teknolojiler):</strong>1G’de olduğu gibi hücresel ağ sitemini kullanır. 2G’nin 1G’ye göre üstünlüğü analog yayından sayısal yayına geçilmiş olmasıdır. Sayısal teknolojide mobil telefonlar, bağlantı ve durum verilerini aynı kanal üzerinden yollar. Bağlantı kurulunca veri (veya ses) akışı bir kanal üzerinden yapılır. Her kullanıcı veri alıp verdiği sürece kanalı elinde tutar, paylaşmaz. Dolayısıyla konuşma süresince bu kanala dışarıdan müdahale edilemez.
+                </ul>
+
+                <h2 id="content10">Kablosuz Yerel Alan Ağ Standartları</h2>
+                <p>Kablosuz teknik standartların oluşturulmasından sorumlu olan ana kuruluş IEEE (Institute of Electrical and Electronics Engineers-Elektrik ve Elektronik Mühendisleri Enstitüsü)’dir. IEEE, LAN ve MAN ağlar için 802.x adı altında bir seri standart yayınlamıştır. Kablosuz LAN ağlar için ise 1997 yılında 802.11 standardı yayınlanmıştır.</p>
+                <p>802.11 standardı, 2.4 GHz bandında FHSS (Frequency Hopping Spread SpectrumFrekans Atlamalı Yaygın Spektrum) ve DSSS (Direct Sequence Spread Spectrum- Düzgün Sıralı Yaygın Spektrum) tekniklerinde 2 Mbps’e kadar veri iletişimi sağlamaktadır. Bu ilk standardın amacı var olan kablolu LAN’ların, kablosuz olarak genişlemesini sağlamaktır.</p>
+                <p>IEEE, bu temel standardı daha yüksek veri iletim hızı, daha iyi servis kalitesi vb. ihtiyaçları karşılamak üzere geliştirmeye devam etmiştir. Geliştirilen yeni standartlar, 802.11x adı ile tanımlanmış olup x bir harfi temsil etmektedir. 1999 yılında sırasıyla 802.11a ve 802.11b standartlarını duyurmuştur. Daha sonra 2003’te 802.11g ve 2009’da 802.11n standartları yayınlanmıştır. Bu standartlar farklı şekilde,
+                    farklı alanlarda kullanılmaktadır.802.11b, g, ve n standartlarına genel olarak Wi-Fi (Kablosuz Bağımlılık) denir. Wi-Fi Alliance olarak bilinen bir kuruluş da farklı üreticilerin kablosuz LAN aygıtlarının test edilmesinden sorumludur. Bir cihazdaki Wi-Fi logosu, o ekipmanın standartları karşıladığı ve aynı standartlara sahip diğer cihazlarla birlikte çalışabileceği anlamına gelir.
+                </p>  
+            </div>
+
+            <div class="col-lg-4">
+                <div class="content-headings">
+                    <h4>İçerik Başlıkları</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <a href="#content1">Kablosuz Ağ Nedir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content2">Kablosuz Teknolojiler</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content3">Kızılötesi</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content4">Radyo Frekansı</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content5">Kablosuz Ağ Çeşitleri</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content6">Kablosuz Kişisel Alan Ağ</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content7">Kablosuz Yerel Alan Ağ</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content8">Kablosuz Metropol Alan Ağ</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content9">Kablosuz Geniş Alan Ağ</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content10">Kablosuz Yerel Alan Ağ Standartları</a>
+                        </li>
+                    </ul>
+                    <button class="toggle-button">
+                        ▼
+                    </button>
+                </div>
+
+                <ul class="list-group">
+                    <h4>Çok Okunanlar</h4>
+                    <li class="list-group-item">
+                        <img src="assets/img/verimerkezi_2-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-network-nedir-ve-isletmeler-icin-neden-onemlidir/">Ağ (Network) Nedir ve İşletmeler İçin Neden Önemlidir?
+                            ?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Veri-Merkezi-10-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-yonetimi-ve-ag-donanimlari-temel-kavramlar/">Ağ Yönetimi ve Ağ Donanımları: Temel Kavramlar</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/network-6-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-protokolleri-ve-iletisim-modelleri-nedir/">Ağ Protokolleri ve İletişim Modelleri Nedir?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Uretken-yapay-zeka-dijital-donusumu-nasil-etkiliyor.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/uretken-yapay-zeka-dijital-donusumu-nasil-etkiliyor">Üretken yapay zekâ günümüzde dijital dönüşümü nasıl etkiliyor?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/blockchain-teknolojisi-ile-tedarik-zinciri.png" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/blockchain-teknolojisi-ile-tedarik-zinciri">Blockchain teknolojisi ile tedarik zincirinde güven ve şeffaflık nasıl sağlanıyor?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Guclu-bir-yapay-zeka-stratejisi-icin-4-onemli-adim-1.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/guclu-bir-yapay-zeka-stratejisi-icin-4-onemli-adim">Güçlü bir yapay zekâ stratejisi için 4 önemli adım</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+    <script src="aktif.js"></script>
+    <script src="form.js"></script>
+    <script src="yukleniyor.js"></script>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="subscribe-section text-center">
+                <h2 class="mb-3">Siber Güvenlik Bültenimize Hemen Abone Olun,</h2>
+                <p class="mb-3">En Son Gelişmelerden İlk Sizin Haberiniz Olsun</p>
+                <form class="subscribe-form d-flex justify-content-center">
+                    <input type="email" placeholder="E-Posta" required class="form-control w-50 me-2" />
+                    <button type="submit" class="btn btn-primary">Abone Ol</button>
+                </form>
+                <div id="responseMessage" class="mt-2"></div>
+            </div>
+    
+            <div class="footer-row row mt-5">
+                <div class="footer-column col-lg-3">
+                    <h3>Sayfa İçeriği</h3>
+                    <ul>
+                        <li><a href="#content1">Kablosuz Ağ Nedir?</a></li>
+                        <li><a href="#content2">Kablosuz Teknolojiler</a></li>
+                        <li><a href="#content5">Kablosuz Ağ Çeşitleri</a></li>
+                        <li><a href="#content6">Kablosuz Kişisel Alan Ağ</a></li>
+                        <li><a href="#content7">Kablosuz Yerel Alan Ağ</a></li>
+                        <li><a href="#content7">Kablosuz Metropol Alan Ağ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Bilgilendirici Kaynaklar</h3>
+                    <ul>
+                        <li><a href="https://verimerkezi.blog/wp-content/uploads/1-1.jpg.webp">Veri Merkezi</a></li>
+                        <li><a href="https://example.com/bluetooth-nfc">Bluetooth ve NFC Güvenliği</a></li>
+                        <li><a href="https://example.com/kablosuz-ag-standartlari">Kablosuz Ağ Standartları</a></li>
+                        <li><a href="https://example.com/guvenli-kablosuz-erisim">Güvenli Kablosuz Erişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Güvenlik İpuçları</h3>
+                    <ul>
+                        <li><a href="https://example.com/sifreleme-teknikleri">Veri Şifreleme Teknikleri</a></li>
+                        <li><a href="https://example.com/vpn-kullanimi">VPN Kullanımı</a></li>
+                        <li><a href="https://example.com/veri-yedekleme">Veri Yedekleme ve Kurtarma</a></li>
+                        <li><a href="https://example.com/siber-egitim">Siber Güvenlik Eğitimi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Hakkımızda</h3>
+                    <ul>
+                        <li><a href="https://example.com/hakkimizda">Biz Kimiz?</a></li>
+                        <li><a href="https://example.com/iletisim">İletişim</a></li>
+                        <li><a href="https://example.com/sss">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="https://example.com/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Bizi Takip Edin metni ve Sosyal Medya Bağlantıları -->
+            <div class="follow-us">
+                <div class="social-media-icons">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

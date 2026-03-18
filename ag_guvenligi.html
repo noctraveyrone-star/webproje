@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ağ Güvenliği</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="doyalarArası.css">
+    <link rel="stylesheet" href="ag_guveniligi.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    
+
+</head>
+<body>
+    <header class="bg-white shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container">
+            <a class="navbar-brand" href="ag_protokolleri.html">
+                <img src="assets/img/logo.png" alt="Logo" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Anasayfa</a></li>
+                    <li><a href="ag_protokolleri.html" class="nav-link ag-protokolleri"><i class="fas fa-network-wired"></i> Ağ Protokolleri</a></li>
+                    <li><a href="ag_guvenligi.html" class="nav-link ag-guvenligi"><i class="fas fa-shield-alt"></i> Ağ Güvenliği</a></li>
+                    <li><a href="ag_topolojileri.html" class="nav-link ag-topolojileri"><i class="fas fa-project-diagram"></i> Ağ Topolojileri</a></li>
+                    <li><a href="kablosuz_aglar.html" class="nav-link kablosuz-aglar"><i class="fas fa-wifi"></i> Kablosuz Ağlar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Sabit "Bize Ulaşın" Kutusu -->
+    <div class="contact-box" onclick="openForm()">
+        <p>Bize Ulaşın</p>
+    </div>
+
+    <!-- Modal (Form İçin) -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                <div class="row">
+                    <div class="col-md-6 form-group">
+                        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 form-group mt-3 mt-md-0">
+                        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-group mt-3">
+                    <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group mt-3">
+                    <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <div class="text-center"><button type="submit">Mesaj Gönder</button></div>
+            </form>
+        </div>
+    </div>
+    <script src="modelaçma.js"></script>
+
+    <main class="container my-4">     
+        <div class="row">  
+            <div class="col-lg-8">
+                <div id="konu-basligi">
+                    <h1><span>AĞ</span> Güvenliği</h1>  
+                </div> 
+
+                <img src="assets/img/Ag-Saldirilari-ve-Ag-Guvenligi-Tehditleri.png" alt="Main Image" class="img-fluid mb-3">
+
+                <h2 id="content1">Ağ Güvenliği Nedir?</h2>
+                <p><strong>Ağ (network) güvenliği</strong>, kurumunuzda internet üzerinden veri alışverişi yapan tüm yazılım ve donanım sistemlerini kapsayan güvenlik terimidir.</p>
+                <p>Firmanızın dijital dönüşümünü tamamlamak için bilgi teknolojileri altyapınıza yeni bir cihaz ya da uygulama eklemeniz sonucu her yeni gelen sistem, ağ üzerinde zafiyet oluşturabilir. Bu zafiyetleri engellemek için ağ güvenliği birincil konularınızdan biri olmalıdır.</p>
+                <p>Teknolojiyle birlikte ağ mimarisi gelişmiş olup karmaşık bir hal almıştır. Bu da yeni tehditlerin, ağ üzerinde görünmeyen açık kapıların oluşmasına neden olur. Buna ek olarak,<strong>5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun ve Kişisel Verilerin Korunması Kanunu (KVKK)</strong>gibi yasaların istediği birtakım sorumluluklar ve yaptırımlara dikkat etmeniz gerekir. Tüm bunlar bir bütün olarak ele alındığında ağ güvenliği, kurumunuz ve kuruluşunuz için çok önemli bir konu olarak karşınıza çıkacaktır.</p>
+                 
+                <h2 id="content2">Ağ Güvenliği Nasıl Sağlanır?</h2>
+                <p>Ağ güvenliği için ağ mimarisini ve bu mimarinin üzerinde hangi uygulamaların çalıştığını öğrenerek işe başlayabilirsiniz. Her bir cihazın ve uygulamanın güncelliğini, teknik desteğinin aktifliğini, yönetilebilirliğini, yasalara uygunluğunu kontrol edebilirsiniz. Tüm bunlar ağ güvenliği için size birtakım ipuçları verecektir. Bunun yanında firmanızın ağ altyapısına gelebilecek <a href="https://berqnet.com/blog/siber-guvenlik-nedir?_gl=1*s8bprj*_up*MQ..*_ga*MTA5MDUzMDc5Ni4xNzM2MjA1MTE3*_ga_RN0YKHN8XZ*MTczNjIwNTExNi4xLjAuMTczNjIwNTExNi4wLjAuMA.."> siber güvenlik</a>tehditlerine karşı önceden hazırlıklı olabilirsiniz. Bu tehditleri tespit etmek için;</p>
+                <p >&#8226; Cihazlardaki konfigürasyon eksiklikleri,</p>
+                <p>&#8226;P2P bağlantıların güvenliği,</p>
+                <p>&#8226;Yazılımlarda yer alan arka kapılar,</p>
+                <p>&#8226;Çalışanların bilgi güvenliği konusunda eksiklikleri,</p>
+                <p>&#8226;Sistem yönetici temelli zafiyetler,</p>
+                <p>&#8226;<a href="https://berqnet.com/blog/kablosuz-ag-guvenligi?_gl=1*6ios1a*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA..">Kablosuz ağ güvenliği,</a></p>
+                <p>&#8226;Kablolu ağ güvenliği gibi belli başlı maddeleri inceleyebilirsiniz.</p>
+                <p>Tüm bunları ve daha fazlasını bir firewall cihazı üzerinden kontrol edebilir, gerekli düzenlemeleri yapabilirsiniz. Bu tarz tehditlere sebep olan istenmeyen web sitelerine erişimin engellenmesi, dışarıdan gelebilecek olası siber saldırı girişimlerine karşı savunma, port yönetimi yapabilme, müşterilerinizin güvenli bir şekilde internet kullanımını sağlama ve bunları yaparken yasalara uygun şekilde log kaydının tutulması gibi konuları rahatlıkla gerçekleştirebilirsiniz.</p>
+
+                <h2 id="content3">KVKK’ya Uygun Teknik Tedbirler Nelerdir?</h2>
+                <p>Firmanızın çalışanları ve müşterileriniz her an sizin bilgi teknolojileri altyapınızı kullanarak veri alışverişi yapar ve bu yapılan veri alışverişi içerisinde <a href="https://berqnet.com/blog/kvkk-nedir?_gl=1*3wkl2r*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA.."> KVKK</a>’ya göre kişisel veri olarak tanımlanmış veriler yer alır. Kişisel verileri toplarken, depolarken ve paylaşırken ilgili kanun, firmanıza birtakım sorumluluklar yükler. 6698 sayılı kanun (KVKK), bünyenizde bulunan kişisel verileri güvenli bir şekilde toplamanızı, veri bütünlüğüne dikkat ederek kayıt altında tutmanızı, olası siber saldırı ihtimaline karşı verileri korumanızı ister. Uçtan uca ağ altyapınızı izleyen ve üzerinden geçen tüm ağ trafiğini detaylı analiz eden bir firewall cihazı, firmanız için gerekli olan KVKK yükümlülüklerini rahatlıkla yerine getirebilir.</p>
+                <p>Bunun yanında saldırı engelleme sistemi olarak da bilinen <a href="https://berqnet.com/blog/ips-ve-ids-nedir?_gl=1*eg3m4i*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA.."> IPS (Intrusion Prevention System) sistemi </a>ile olası siber saldırı tehditlerini önceden tespit edebilirsiniz. Bilgi Teknolojileri Kurumu (BTK) bünyesinde yer alan, 7/24 dünyadaki siber güvenlik gelişmelerini takip eden Ulusal Siber Olaylara Müdahale Merkezi 
+                <a href="https://berqnet.com/blog/usom-nedir?_gl=1*cmekdb*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA..">(USOM)</a>ile entegrasyon, ağ üzerinden alabileceğiniz tüm tehditlere karşı anında haberdar olmanızı sağlayabilir. Bu şekilde firmanızın sorumluluğunda olan tüm kişisel verileri güvenli bir şekilde kayıt altında tutabilir, olası veri kayıplarına karşı koruyabilirsiniz. Ayrıca <strong>WAN yönetimi, ağ yönetimi,<a href="https://berqnet.com/blog/hotspot-nedir?_gl=1*mncek6*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA..">hotspot </a>yönetimi, kullanıcı yetkilendirme, log yönetimi, raporlama</strong>gibi yetkinliklere sahip olmanız firmanızın ağ mimarisini daha iyi tanımanıza yardımcı olacaktır.</p>
+
+                <h2 id="content4">5651 Sayılı Kanuna Göre Ağ Güvenliği</h2>
+                <p><a href="https://berqnet.com/blog/5651-sayili-yasa?_gl=1*nrxgcl*_up*MQ..*_ga*ODcxODI4NzUyLjE3MzYyMDYxMTI.*_ga_RN0YKHN8XZ*MTczNjIwNjExMS4xLjAuMTczNjIwNjExMS4wLjAuMA..">5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun</a> ve İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik hükümleri uyarınca firma düzeyinde toplu internet hizmeti sunan tüm kurum ve kuruluşlar, internet üzerinden yapılan tüm erişim kayıtlarını elektronik ortamda kendi sistemlerine kaydetmek ve iki yıl süre ile saklamak zorundadır. Eğer sizin firmanız da çalışanlarına ve müşterilerine internet hizmeti kullanımı sunuyorsa ilgili mevzuat hükümleri uyarınca siz de bu kaydetme ve belirtilen süre için saklama işlemlerini yapmalısınız. Ağ güvenliği için gerekli olan bu kayıtlar; mevzuatın uygun gördüğü ölçüde toplanmalı, KVKK’ya göre kaydedilmeli, yasalara göre raporlanabilmelidir. Bunun için altyapınız ne ölçüde olursa olsun,
+                mutlaka firmanız bünyesinde mevzuata uygun bir şekilde kayıt tutabilen bir firewall cihazına ihtiyacınız vardır.</p>
+                <p>5651 sayılı Kanun ve ilgili Yönetmelik hükümlerine göre firmanızın internet bağlantısı üzerinden bir suç işlenmesi durumunda suçun işlendiği tarihe göre erişim kayıtlarının bulunabilmesi firmanızı resmi makamlara karşı rahatlatacaktır. Bu açıdan suçun asıl sorumlusunu ortaya koymanızdan dolayı ağ güvenliği konusunda gereklilikleri yerine getirmiş olacaksınız. Bu sebeple firmanızın 
+                gereksiz cezalar almasını engellerken kamuoyundaki itibarınızı koruma altına alabilirsiniz. Tüm bunları firewall cihazı ile kolayca yapabilirsiniz.</p>
+                
+                <h2 id="content5">Uzaktan Erişim Güvenliği Nasıl Sağlanır?</h2>
+                <p>Çalışanlarınıza uzaktan çalışma imkânı sunmak artık çok kolay. Sanal Özel Ağ olarak tanımlanan <a href="https://berqnet.com/blog/vpn-nedir?_gl=1*1ypp4j5*_up*MQ..*_ga*MjY2MDgzNjkwLjE3MzYyMDY4NDA.*_ga_RN0YKHN8XZ*MTczNjIwNjgzOS4xLjAuMTczNjIwNjgzOS4wLjAuMA.."> VPN </a> ile çalışanlarınız, firmanıza gelmeden yereldeki bilgisayarlarına uzaktan erişim sağlayabilir; 
+                    firmanıza özel muhasebe, İK, CRM gibi uygulamaları yönetebilirler. Bir açıdan bunun gerekli olduğu düşünülse de böyle bir uygulamanın güvenlik açığı meydana getirebileceğini unutmamalısınız. Bunun için firewall cihazı üzerinden belirleyeceğiniz birtakım kurallar ile ağ güvenliği konusunda içiniz rahat edebilir. Bağlantı yapan iki cihaz arasında veriler uçtan 
+                    uca şifrelenir.Uzaktan erişim güvenliği sağlandıktan sonra çalışanlarınız güvenli bir şekilde evlerinden sorunsuz çalışabilir, şirketinize ait veriler güvenli bir şekilde korunur.</p>
+                
+                <h2 id="content6">Kablosuz Ağ Güvenliği Nedir?</h2>
+                <p>Ağ mimarinizin daha geniş alanlara ulaşabilmesini sağlayan kablosuz ağ cihazları, bazen birtakım zafiyetlere sebebiyet verebilir. Bu açıdan, kablosuz ağ güvenliği için alacağınız tedbirler ile 
+                    olası siber güvenlik tehditlerine önceden müdahale edebilirsiniz. Özellikle ağ içerisinde yer alan kablosuz ağ cihazlarının yönetim ekranlarının güçlü bir şifre ile korunması gerekmektedir. Şifresi olmayan her 
+                    cihaz ağınız için tehdit oluşturmaktadır. Bunun yanında hangi MAC veya <a href="https://berqnet.com/blog/ip-nedir?_gl=1*1n7ysba*_up*MQ..*_ga*MjY2MDgzNjkwLjE3MzYyMDY4NDA.*_ga_RN0YKHN8XZ*MTczNjIwNjgzOS4xLjAuMTczNjIwNjgzOS4wLjAuMA.."></a>sahip 
+                    cihazın, hangi cihaza erişim sağlayabileceğini belirleyen ağ erişim kontrolü ayrıntılı bir şekilde yapılmalıdır. Port kontrollerinin de firewall üzerinden yapılması gerekmektedir.</p>
+
+                <h2 id="content7">Ağ Güvenliğinin Geliştirilmesinde Yönetimin Rolü</h2>
+                <p>Bir organizasyonda kapsamlı bir güvenlik yaklaşımından bahsedebilmek için en alt çalışandan en üst çalışana kadar konunun gerekliliğine inanılması gerekmektedir. Yönetimin desteği olmadan genellikle politikalar ilerleyemez. Alt düzeyden gelen politika talepleri ise her zaman karşılık bulamayabilir.</p>
+                <p>Güvenlik politikalarının oluşturulması organizasyonun en üst yönetiminden başlayabilir. Yukarıdan aşağıya bir politika geliştirilmesi yaklaşımının avantajı, politikanın şirketin stratejisiyle ve genel politikaları ile uyumlu olmasını sağlar. Dezavantajı ise alt çalışanların hemen kabullenmeyebilmesidir. Bu durumda sürecin başarıya ulaşması çok zaman alacaktır. İkinci bir yaklaşım ise, aşağıdan yukarıya politika geliştirme yöntemidir. Aşağıdan yukarıya doğru politika geliştirme, operasyonel çalışanların kaygılarını gidereceği için hızlıca kabullenmeyi sağlayabilir.</p>
+                <p>Talep aşağıdan geldiği için çalışanlar ihtiyacı görmüş ve o nedenle güvenlik politikaları geliştirilmiştir. Dolayısı ile organizasyon içerisinde kabullenilmesi ve uygulanması hızlı olacaktır. Ancak yöneticinin desteği alınmadığı için organizasyon içerisinde uygulanabilirliği risk altındadır.</p>
+                <p>Görüldüğü üzere birbirilerine karşı artı ve eksileri bulunan iki yaklaşımın orta noktasının bulunması politikaların en verimli uygulanma şeklini ortaya koyacaktır.</p>
+                
+            </div>
+            
+            <div class="col-lg-4">
+                
+                <div class="content-headings">
+                    <h4>İçerik Başlıkları</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <a href="#content1">Ağ Güvenliği Nedir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content2">Ağ Güvenliği Nasıl Sağlanır?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content3">KVKK’ya Uygun Teknik Tedbirler Nelerdir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content4">5651 Sayılı Kanuna Göre Ağ Güvenliği</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content5">Uzaktan Erişim Güvenliği Nasıl Sağlanır?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content6">Kablosuz Ağ Güvenliği Nedir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content7">Ağ Güvenliğinin Geliştirilmesinde Yönetimin Rolü</a>
+                        </li>
+                        <li class="list-group-item">
+                        </li>
+
+                    </ul>
+                    <button class="toggle-button">
+                        ▼
+                    </button>
+                </div>
+                <div class="logo">
+                    <span>GÜVENLİ</span> ÇÖZÜMLER
+                </div>
+                <div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <p><strong> Güvenlik Algoritması</strong> - Gece saatlerinde yapılan taleplere karşı daha sıkı denetim uygulanırken, gün içerisinde talepler daha hızlı işlenir.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-lock"></i>
+                        <p><strong> Şifreleme Protokolleri</strong> - Veriler, en son teknolojiye uygun olarak AES-256 şifreleme standardıyla korunur.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-network-wired"></i>
+                        <p><strong> Güvenli Bağlantılar</strong> - Ağ üzerindeki tüm veri akışı, güvenli VPN tünelleri üzerinden yönlendirilir.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-user-shield"></i>
+                        <p><strong> Kullanıcı Yetkilendirme</strong> - Her kullanıcı, kimlik doğrulama sürecinden geçerek ağa erişim sağlar.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-fire-alt"></i>
+                        <p><strong> Gerçek Zamanlı Tehdit Tespiti</strong> - Güvenlik sistemi, anormal trafik veya şüpheli aktiviteleri anında algılar ve raporlar.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-server"></i>
+                        <p><strong> Yedekli Sunucular</strong> - Sistem, kesintisiz erişim için farklı veri merkezlerinde yedekli olarak çalışır.</p>
+                    </div>
+                </div>
+                
+                
+                <ul class="list-group">
+                    <h4>Çok Okunanlar</h4>
+                    <li class="list-group-item">
+                        <img src="assets/img/firewall-ne-ise-yariyor_protokolop.jpg" alt="Konu başlığı resmi">
+                        <a href="https://berqnet.com/blog/firewall-nedir">Firewall Nedir, Nasıl Çalışır?</a>
+                        
+                    </li>
+                    <li class="list-group-item">
+                        <img  src="assets/img/nfc.webp" alt="Konu başlığı resmi">
+                        <a href="https://mamadunyasi.com.tr/kediblog/nfc-nedir-gunluk-hayatimizda-nasil-kullanilir">NFC Nedir? Nasıl Çalışır? Kullanım Alanları Nelerdir?</a>
+                    </li>
+                    
+                    <li class="list-group-item">
+                        <img src="assets/img/dns.jpg" alt="Konu başlığı resmi">
+                        <a href="https://ofcskn.com/tr/dns-nedir-nasil-calisir">DNS Nedir? DNS Ayarları Değiştirme Rehberi</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/gelecegin-meslekleri.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.anadoluekspres.com.tr/haber/gelecegin-meslekleri-neler-53375r">Geleceğin Meslekleri Neler Olacak?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/hotspot-nedir__resize-688__op.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.anadoluekspres.com.tr/haber/gelecegin-meslekleri-neler-53375r">Hotspot Nedir?Hostop Ayarları Nasıl Yapılır</a>
+                    </li>
+                </ul>
+                
+                
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+    <script src="aktif.js"></script>
+    <script src="form.js"></script>
+    <script src="yukleniyor.js"></script>
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="subscribe-section text-center">
+                <h2 class="mb-3">Siber Güvenlik Bültenimize Hemen Abone Olun,</h2>
+                <p class="mb-3">En Son Gelişmelerden İlk Sizin Haberiniz Olsun</p>
+                <form class="subscribe-form d-flex justify-content-center">
+                    <input type="email" placeholder="E-Posta" required class="form-control w-50 me-2" />
+                    <button type="submit" class="btn btn-primary">Abone Ol</button>
+                </form>
+                <div id="responseMessage" class="mt-2"></div>
+            </div>
+    
+            <div class="footer-row row mt-5">
+                <div class="footer-column col-lg-3">
+                    <h3>Sayfa İçeriği</h3>
+                    <ul>
+                        <li><a href="#content1">Ağ Güvenliği Nedir?</a></li>
+                        <li><a href="#content2">Ağ Güvenliği Nasıl Sağlanır?</a></li>
+                        <li><a href="#content3">KVKK’ya Uygun Teknik Tedbirler Nelerdir?</a></li>
+                        <li><a href="#content6">Uzaktan Erişim Güvenliği Nasıl Sağlanır?</a></li>
+                        <li><a href="#content7">Kablosuz Ağ Güvenliği Nedir?</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Bilgilendirici Kaynaklar</h3>
+                    <ul>
+                        <li><a href="https://verimerkezi.blog/wp-content/uploads/1-1.jpg.webp">Veri Merkezi</a></li>
+                        <li><a href="https://example.com/bluetooth-nfc">Bluetooth ve NFC Güvenliği</a></li>
+                        <li><a href="https://example.com/kablosuz-ag-standartlari">Kablosuz Ağ Standartları</a></li>
+                        <li><a href="https://example.com/guvenli-kablosuz-erisim">Güvenli Kablosuz Erişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Güvenlik İpuçları</h3>
+                    <ul>
+                        <li><a href="https://example.com/sifreleme-teknikleri">Veri Şifreleme Teknikleri</a></li>
+                        <li><a href="https://example.com/vpn-kullanimi">VPN Kullanımı</a></li>
+                        <li><a href="https://example.com/veri-yedekleme">Veri Yedekleme ve Kurtarma</a></li>
+                        <li><a href="https://example.com/siber-egitim">Siber Güvenlik Eğitimi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Hakkımızda</h3>
+                    <ul>
+                        <li><a href="https://example.com/hakkimizda">Biz Kimiz?</a></li>
+                        <li><a href="https://example.com/iletisim">İletişim</a></li>
+                        <li><a href="https://example.com/sss">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="https://example.com/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Bizi Takip Edin metni ve Sosyal Medya Bağlantıları -->
+            <div class="follow-us">
+                <div class="social-media-icons">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
+

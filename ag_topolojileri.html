@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kablosuz Ağlar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="doyalarArası.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="bg-white shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container">
+            <a class="navbar-brand" href="ag_protokolleri.html">
+                <img src="assets/img/logo.png" alt="Logo" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Anasayfa</a></li>
+                    <li><a href="ag_protokolleri.html" class="nav-link ag-protokolleri"><i class="fas fa-network-wired"></i> Ağ Protokolleri</a></li>
+                    <li><a href="ag_guvenligi.html" class="nav-link ag-guvenligi"><i class="fas fa-shield-alt"></i> Ağ Güvenliği</a></li>
+                    <li><a href="ag_topolojileri.html" class="nav-link ag-topolojileri"><i class="fas fa-project-diagram"></i> Ağ Topolojileri</a></li>
+                    <li><a href="kablosuz_aglar.html" class="nav-link kablosuz-aglar"><i class="fas fa-wifi"></i> Kablosuz Ağlar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="contact-box" onclick="openForm()">
+        <p>Bize Ulaşın</p>
+    </div>
+
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                <div class="row">
+                    <div class="col-md-6 form-group">
+                        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 form-group mt-3 mt-md-0">
+                        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-group mt-3">
+                    <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group mt-3">
+                    <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <div class="text-center"><button type="submit">Mesaj Gönder</button></div>
+            </form>
+        </div>
+    </div>
+
+    <main class="container my-4">
+        <div class="row">
+            <div class="col-lg-8">
+                <div id="konu-basligi">
+                    <h1>Ağ Topolojileri</h1>
+                </div>                
+                <img src="assets/img/Kucuk-Isletmeler-icin-Etkili-Ag-Olusturma-Ipuclari.jpg" alt="Ağ Güvenliği" class="img-fluid mb-3">
+                <p>Bu makalemizde ağ topolojileri nedir, çeşitleri nelerdir açıklamaya çalışacağız. Çeşitlerine göre fiziksel ve mantıksal topolojiler hakkında da bilgi vereceğimiz makalemizde halka, yıldız ve ağaç topolojisi hakkında da bilgi vereceğiz. Bilgisayar ağları hakkında daha temel bilgi için daha önce yayınladığımız <a href="https://www.teknologweb.com/bilgisayar-aglari-temelleri-ag-nedir"> bilgisayar ağları</a>temelleri,
+                <a href="https://www.teknologweb.com/ag-mimarileri-nedir"> ağ mimarileri </a>ve <a href="https://www.teknologweb.com/cografi-acidan-ag-turleri"> coğrafi ağ türleri</a>makalelerimizi okumanızı tavsiye ederiz</p>
+
+                <h2 id="content1">Ağ Topolojileri Nedir?</h2>
+                <p><strong>Ağ topolojileri nedir</strong>sorusunun en net cevabı, “bir ağı oluşturan cihazların fiziksel ve mantıksal yerleşimidir“. Ağ topolojileri fiziksel topoloji ve mantıksal topoloji olmak üzere 2 sınıfa ayrılır.</p>
+
+                <h2 id="content2">Fiziksel Topoloji Nedir?</h2>
+                <p>Ağ cihazlarının bağlantı şekilleri, kullanılan kablolar ve kabloların yerleşim düzeni, cihazların ağ üzerindeki yerleşimleri fiziksel topoloji olarak tanımlanır. Fiziksel topoloji türleri ortak yol, halka, yıldız, genişletilmiş yıldız, örgü ve ağaç topolojisidir. <strong>Fiziksel ağ topolojileri </strong>aşağıda tarif edilmiştir.</p>
+
+                <h2 id="content3">Ortak Yol Topolojisi (Bus)</h2>
+                <p><strong>Ortak yol topolojisinde</strong>letişim omurga (backbone) denilen tek bir hat üzerinden gerçekleştirilir. Ağda gönderilen veri hedefe ulaşıncaya kadar veya sonlandırıcıya gelinceye kadar hat üzerinde bulunan tüm cihazlara uğrar. Bu sebeple ağ performansı oldukça düşük bir topolojidir.</p>
+                <p>Bus topolojisinde genellikle koaksiyel kablo kullanılır. İnce koaksiyel kablo kullanıldığında hattın uzunluğu 185 metre, kalın koaksiyel kablo kullanıldığında en fazla 500 metredir. Ağa maksimum 30 cihaz bağlanabilir.Ağ üzerindeki bir cihaz veri göndermeden önce hattın başka bir cihaz tarafından kullanılıp kullanılmadığını kontrol eder. Ağ kullanımdaysa hattın boşalmasını bekler.</p>
+                <img src="assets/img/ortak-yol-topolojisi-bus.png" alt="Ağ Güvenliği" class="img-fluid mb-3">
+                <h5>Ortak yol topolojisinin avantajları;</h5>
+                <ul>
+                    <li><p>Ağın kurumu kolaydır.</p> </li>
+                    <li><p>Ağa yeni cihaz eklenmesi kolaydır.</p></li>
+                    <li><p>Ekonomiktir.</p></li>
+                    <li><p>Daha az kablo kullanılır.</p></li>
+                    <li><p>Switch/hub gerektirmez.</p></li>
+                </ul>
+                <h5>Ortak yol topolojisinin dezavantajları;</h5>
+                <ul>
+                    <li><p>Ağa bağlanabilecek cihaz sayısı sınırlıdır.</p></li>
+                    <li><p>Ağın hat uzunluğu sınırlıdır.</p></li>
+                    <li><p>Omurga üzerindeki bir sorun tüm ağı etkiler..</p></li>
+                    <li><p>Yaşanabilecek sorunların tespiti ve giderilmesi zordur.</p></li>
+                    <li><p>Ağın bant genişliği düşüktür.</p></li>
+                </ul>
+
+                <h2 id="content4">Halka Topolojisi (Ring)</h2>
+                <p>Halka topolojisinde, halka biçimindeki ağ üzerinden gönderilen veri alıcı cihaza ulaşıncaya kadar ağ üzerindeki tüm cihazlara teker teker uğrar. Ağ üzerindeki veri 3 byte’ lık jeton (token) 
+                    denilen bir kılavuz ile gönderilir. Jeton ağ üzerinde sürekli dolaşır ve göndericiden aldığı veriyi alıcıya ulaştırır. Halka topolojisinde ağa bağlı cihazlardan birinin arızalanması ağın çökmesine sebep olur.
+                    Halka topolojisinin yapısı merkezde bulunan bir Multistation Access Unit (MAU) ve ağa bağlı cihazlardan oluşur. Ağ bağlantısı çift burgulu kablolar ile gerçekleştirilir. Halka topolojisi, ağ topolojileri içerisinde en az kullanıma sahip topolojidir.</p>
+                <img src="assets/img/halka-topolojisi-ring.png" alt="Ağ Güvenliği" class="img-fluid mb-3">
+                <h5 id="content5">Halka topolojisinin avantajları;</h5>
+                <ul>
+                    <li><p>Bağlı tüm cihazlar aynı yetkiye sahiptir.</p></li>
+                    <li><p>Sunucuya ihtiyaç yoktur.</p></li>
+                    <li><p>Ağın büyütülmesi performansı az etkiler.</p></li>
+                </ul>
+                <h5>Halka topolojisinin dezavantajları;</h5>
+                <ul>
+                    <li><p>Bağlı cihazlardan birindeki arıza ağın çökmesine neden olur.</p></li>
+                    <li><p>Sunucuya ihtiyaç yoktur.</p></li>
+                </ul>
+
+                <h5 id="content5">Yıldız Topolojisi (Star)</h5>
+                <p>Yıldız topolojisi en yaygın kullanıma sahip topolojidir. Merkezdeki bir hub ya da swith’ e bağlı cihazların iletişimi merkezde bulunan cihaz üzerinden gerçekleştirilir. Ağa bağlı bir göndericiden çıkan veri önce merkezdeki hub ya da switch’ e gelir, oradan da alıcı cihaza gönderilir. Hub ya da switch’ teki bir 
+                    sorun tüm ağı etkiler.Yıldız topolojisinde çift burgulu kablolar kullanılır. Cihazların hub ya da switch uzaklığı en fazla 100 metredir. 100 metreden sonra performans büyük oranda düşer.</p>
+                <img src="assets/img/yildiz-topolojisi-star.png" alt="Ağ Güvenliği" class="img-fluid mb-3">
+                <h5>Yıldız topolojisinin avantajları;</h5>
+                <ul>
+                    <li><p>Ağın yönetimi ve sorun tespiti kolaydır.</p></li>
+                    <li><p>Ağa yeni cihaz eklemek kolaydır.</p></li>
+                    <li><p>Bağlı cihazda oluşacak sorun ağı etkilemez.</p></li>
+                </ul>
+                <h5>Yıldız topolojisinin dezavantajları;</h5>
+                <ul>
+                    <li><p>Merkezdeki cihazda oluşacak sorun tüm ağı etkiler.</p></li>
+                    <li><p>Çok fazla kablo bağlantısı gerektirir.</p></li>  
+                </ul>
+
+                <h2 id="content6">Genişletilmiş Yıldız Topolojisi (Extended Star)</h2>
+                Yıldız topolojisinin genişletilmiş halidir. Merkezde bulunan hub ya da switch’ e yeni hub/switch eklenmesi ile oluşturulur. Ağa bağlanacak cihaz sayısının çok olması ve hub/switch’ in port sayısının yetersiz kaldığı durumlarda ağa yeni hub/switch’ lerin bağlanması genişletilmiş yıldız topolojisinin kullanımına örnektir.
+
+                <h3 id="content7">Örgü Topolojisi (Mesh)</h3>
+                <p>Örgü topolojisinde, ağa bağlı bir cihaz ağdaki diğer cihazlara doğrudan bağlantılıdır. Çoğunlukla geniş alan ağları (WAN) arasında kullanılır. Ağa bağlı cihaz sayısı ‘N‘ ise, ağ üzerindeki bağlantı sayısı ‘N*(N-1)/2‘ adettir.</p>
+                <img src="assets/img/halka-topolojisi-ring.png" alt="Ağ Güvenliği" class="img-fluid mb-3">
+                <h5>Örgü topolojisinin avantajları;</h5>
+                <ul>
+                    <li><p>Bir cihaza bağlı hatta sorun oluşması cihazın iletişimini kesmez.</p></li>
+                    <li><p>Veri iletim hızı oldukça yüksektir.</p></li>
+                    <li><p>Ağın genişletilmesi diğer bağlantıları etkilemeden yapılabilir.</p></li>
+                </ul>
+
+                <h2>Mantıksal Topoloji Nedir?</h2>
+                <p>Ağ üzerindeki cihazların haberleşme şekilleri ve kullandıkları iletişim protokolleri mantıksal topoloji ile açıklanır. Mantıksal ağ topolojileri yayın topolojisi ve jetonlu geçiş topolojisi olmak üzere 2 sınıfa ayrılır.
+                    Bu topolojide gönderici cihaz veriyi ağa bırakır, veri alıcıya ulaşıncaya kadar tüm ağı dolaşır. Ağa bağlı cihazların öncelik hakkı yoktur ve ağdaki tüm cihazlara veri iletimi gerçekleştirilir.</p>
+                <p>Halka topolojisinde olduğu gibi tüm ağı dolaşan bir jeton (token) veri iletimini gerçekleştirir. Jeton ağ üzerinde dolaşırken sırayla tüm cihazlarla iletişime geçer ve gönderilecek ya da alınacak veri olup olmadığını kontrol eder.</p>
+                
+            </div>
+            <div class="col-lg-4">
+                <div class="content-headings">
+                    <h4>İçerik Başlıkları</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <a href="#content1">Ağ Topolojileri Nedir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content2">Fiziksel Topoloji Nedir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content3">Ortak Yol Topolojisi (Bus)</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content4">Halka Topolojisi (Ring)</a>
+                        </li><li class="list-group-item">
+                            <a href="#content5">Yıldız Topolojisi (Star)</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content6">Genişletilmiş Yıldız Topolojisi (Extended Star)</a>
+                        </li><li class="list-group-item">
+                            <a href="#content7">Mantıksal Topoloji Nedir?</a>
+                        </li>
+                    </ul>
+                    <button class="toggle-button">
+                        ▼
+                    </button>
+                </div>
+
+                <ul class="list-group">
+                    <h4>Çok Okunanlar</h4>
+                    <li class="list-group-item">
+                        <img src="assets/img/verimerkezi_2-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-network-nedir-ve-isletmeler-icin-neden-onemlidir/">Ağ (Network) Nedir ve İşletmeler İçin Neden Önemlidir?
+                            ?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Veri-Merkezi-10-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-yonetimi-ve-ag-donanimlari-temel-kavramlar/">Ağ Yönetimi ve Ağ Donanımları: Temel Kavramlar</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/network-6-770x470.jpg.webp" alt="Konu başlığı resmi">
+                        <a href="https://verimerkezi.blog/ag-protokolleri-ve-iletisim-modelleri-nedir/">Ağ Protokolleri ve İletişim Modelleri Nedir?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Uretken-yapay-zeka-dijital-donusumu-nasil-etkiliyor.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/uretken-yapay-zeka-dijital-donusumu-nasil-etkiliyor">Üretken yapay zekâ günümüzde dijital dönüşümü nasıl etkiliyor?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/blockchain-teknolojisi-ile-tedarik-zinciri.png" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/blockchain-teknolojisi-ile-tedarik-zinciri">Blockchain teknolojisi ile tedarik zincirinde güven ve şeffaflık nasıl sağlanıyor?</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/Guclu-bir-yapay-zeka-stratejisi-icin-4-onemli-adim-1.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.innova.com.tr/blog/guclu-bir-yapay-zeka-stratejisi-icin-4-onemli-adim">Güçlü bir yapay zekâ stratejisi için 4 önemli adım</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+    <script src="aktif.js"></script>
+    <script src="form.js"></script>
+    <script src="yukleniyor.js"></script>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="subscribe-section text-center">
+                <h2 class="mb-3">Siber Güvenlik Bültenimize Hemen Abone Olun,</h2>
+                <p class="mb-3">En Son Gelişmelerden İlk Sizin Haberiniz Olsun</p>
+                <form class="subscribe-form d-flex justify-content-center">
+                    <input type="email" placeholder="E-Posta" required class="form-control w-50 me-2" />
+                    <button type="submit" class="btn btn-primary">Abone Ol</button>
+                </form>
+                <div id="responseMessage" class="mt-2"></div>
+            </div>
+    
+            <div class="footer-row row mt-5">
+                <div class="footer-column col-lg-3">
+                    <h3>Sayfa İçeriği</h3>
+                    <ul>
+                        <li><a href="#content1">Ağ Topolojileri Nedir?</a></li>
+                        <li><a href="#content2">Fiziksel Topoloji Nedir?</a></li>
+                        <li><a href="#content3">Ortak Yol Topolojisi (Bus)</a></li>
+                        <li><a href="#content4">Halka Topolojisi (Ring)</a></li>
+                        <li><a href="#content6">Genişletilmiş Yıldız Topolojisi (Extended Star)</a></li>
+                        <li><a href="#content7">Örgü Topolojisi (Mesh)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Bilgilendirici Kaynaklar</h3>
+                    <ul>
+                        <li><a href="https://verimerkezi.blog/wp-content/uploads/1-1.jpg.webp">Veri Merkezi</a></li>
+                        <li><a href="https://example.com/bluetooth-nfc">Bluetooth ve NFC Güvenliği</a></li>
+                        <li><a href="https://example.com/kablosuz-ag-standartlari">Kablosuz Ağ Standartları</a></li>
+                        <li><a href="https://example.com/guvenli-kablosuz-erisim">Güvenli Kablosuz Erişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Güvenlik İpuçları</h3>
+                    <ul>
+                        <li><a href="https://example.com/sifreleme-teknikleri">Veri Şifreleme Teknikleri</a></li>
+                        <li><a href="https://example.com/vpn-kullanimi">VPN Kullanımı</a></li>
+                        <li><a href="https://example.com/veri-yedekleme">Veri Yedekleme ve Kurtarma</a></li>
+                        <li><a href="https://example.com/siber-egitim">Siber Güvenlik Eğitimi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Hakkımızda</h3>
+                    <ul>
+                        <li><a href="https://example.com/hakkimizda">Biz Kimiz?</a></li>
+                        <li><a href="https://example.com/iletisim">İletişim</a></li>
+                        <li><a href="https://example.com/sss">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="https://example.com/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+                <!-- Bizi Takip Edin metni ve Sosyal Medya Bağlantıları -->
+            <div class="follow-us">
+                <div class="social-media-icons">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ağ Protokolleri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="doyalarArası.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="bg-white shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container">
+            <a class="navbar-brand" href="ag_protokolleri.html">
+                <img src="assets/img/logo.png" alt="Logo" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Anasayfa</a></li>
+                    <li><a href="ag_protokolleri.html" class="nav-link ag-protokolleri"><i class="fas fa-network-wired"></i> Ağ Protokolleri</a></li>
+                    <li><a href="ag_guvenligi.html" class="nav-link ag-guvenligi"><i class="fas fa-shield-alt"></i> Ağ Güvenliği</a></li>
+                    <li><a href="ag_topolojileri.html" class="nav-link ag-topolojileri"><i class="fas fa-project-diagram"></i> Ağ Topolojileri</a></li>
+                    <li><a href="kablosuz_aglar.html" class="nav-link kablosuz-aglar"><i class="fas fa-wifi"></i> Kablosuz Ağlar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    
+    <!-- Sabit "Bize Ulaşın" Kutusu -->
+    <div class="contact-box" onclick="openForm()">
+        <p>Bize Ulaşın</p>
+    </div>
+
+    <!-- Modal (Form İçin) -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                <div class="row">
+                    <div class="col-md-6 form-group">
+                        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 form-group mt-3 mt-md-0">
+                        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-group mt-3">
+                    <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group mt-3">
+                    <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <div class="my-3">
+                    <div class="loading"></div>
+                    <div class="error-message"></div>
+                    <div class="sent-message"></div>
+                </div>
+                <div class="text-center"><button type="submit">Mesaj Gönder</button></div>
+            </form>
+        </div>
+    </div>
+    <script src="modelaçma.js"></script>
+
+    
+    
+
+    <main class="container my-4">     
+        <div class="row">
+            
+            <div class="col-lg-8">
+                <div id="konu-basligi">
+                    <h1>Ağ Protokolleri</h1>
+                    
+                </div> 
+                <style>
+                    .madde {
+                      margin-bottom: 20px; /* Her madde arasına boşluk ekler */
+                    }
+                </style>               
+                
+                <img src="assets/img/resim5.jpg" alt="Main Image" class="img-fluid mb-3">
+                <p>Dünyamız internet ve ağlar aracılığıyla daha fazla birbirine bağlandıkça, cihazların ağ protokolleri aracılığıyla birbirleriyle nasıl iletişim kurduğunu anlamak önemlidir. Peki ağ protokolleri nelerdir? 
+                    Özünde, ağ protokolleri, bir ağdaki farklı cihazlar arasında verilerin nasıl iletileceğini belirleyen yerleşik kurallar kümeleridir. Cihazların, iç yapıları, süreçleri veya standartlarındaki farklılıklardan bağımsız olarak, bilgileri güvenilir bir şekilde alışveriş etmelerine olanak tanıyan ortak diller sağlarlar. </p>
+                <p>Ağ protokolleri olmazsa olmazdır; onlar olmadan, ağa bağlı cihazlar birbirleriyle etkileşime giremez ve bildiğimiz modern internet basitçe çalışamaz. Bir e-posta gönderdiğinizde, bir web sayfasını görüntülediğinizde, bir videoyu yayınladığınızda veya bir dosyayı bir ağ üzerinden aktardığınızda, ağ protokollerine güveniyorsunuz.
+                    Bu yazıda, ağ protokollerinin ne olduğunu, OSI iletişim modeline göre nasıl çalıştıklarını, protokol türlerini, bunları kimin kullandığını ve daha fazlasını inceleyeceğiz. Sonunda, ağ bağlantısının omurgası hakkında sağlam bir anlayışa sahip olacaksınız.</p>
+
+                <h2 id="content1">Ağ Protokolleri Nelerdir?</h2>
+                <p>Bir ağ protokolü, iki veya daha fazla ağ cihazı arasındaki iletişim için kuralları ve prosedürleri belirler ve bunların gönderici ve alıcı olarak güvenilir bir şekilde bilgi alışverişinde bulunmalarını sağlar. Ağ protokolleri, aşağıdakiler de dahil olmak üzere kuralları tanımlar:</p>
+                <p class="madde">&#8226; Mesajları biçimlendirme sözdizimi </p>
+                <p class="madde">&#8226; Anlamı yorumlamak için semantik </p>
+                <p class="madde">&#8226; Koordinasyon iletimi için senkronizasyon </p>
+                <p class="madde">&#8226; Hata toleransı için hata işleme </p>
+                <p>Protokoller, mesajların ve veri paketlerinin hedefte nasıl yapılandırılacağı, adresleneceği, iletileceği, yönlendirileceği ve başarılı bir şekilde alınacağı ayrıntılarını resmileştirir. Bu, çeşitli donanım ve yazılımlara sahip farklı cihazların heterojen ağlar arasında iletişim kurmasını sağlar.
+                  Bu, farklı ülkelerden iki şirketin tüm ticari işlemlerini yürütmek için üçüncü taraf ortak bir dil üzerinde karar vermesine benzer. Çoğu zaman, her iki şirket de İngilizce konuşmayan ülkelerden olsa bile, bu dil İngilizcedir.</p>
+                <p>Benzer şekilde, tamamen farklı donanım ve yazılımlara sahip ağ cihazları, güvenilir bir şekilde iletişim kurmak için ortak protokollere güvenir; tıpkı uluslararası şirketlerin birlikte başarılı bir şekilde iş yapmak için İngilizceyi evrensel bir dil olarak benimsemeleri gibi. 
+                    Protokoller, bu cihazların her ikisinin de anlayabileceği formatlarda bilgi alışverişinde bulunmalarına olanak tanıyan standartlaştırılmış bir dil sağlar; tıpkı İngilizce dil bilgisi ve kelime dağarcığının taraflar arasındaki anlama boşluklarını kapatması gibi. </p>
+
+                <h2 id="content2">Ağ protokolleri nasıl çalışır?</h2>
+                <p>Ağ protokollerini anlamak için öncelikle cihazların ağlar üzerinden nasıl iletişim kurduğunu anlamak gerekir.<a href="https://tr.wikipedia.org/wiki/OSI_modeli" onclick="showOSIInfo()"> OSI (Açık Sistemler Bağlantısı) modeli</a>, ağ iletişiminin yedi ayrı katmanda nasıl çalıştığını kavramsallaştıran bir çerçevedir. Her katman, cihazların ağlar üzerinden iletişim kurması için gereken belirli işlevleri ele alır.</p>
+                <p>Verileri bir cihazdan diğerine göndermek için, veriler gönderen cihazdaki her OSI katmanından dikey olarak aşağı doğru geçer; burada her katmandaki protokoller daha fazla bilgi ekler ve verileri iletime hazırlar. </p>
+                <p>Veriler daha sonra fiziksel ortam (örneğin Ethernet kabloları) üzerinden ham bitler olarak alıcı cihaza iletilir. Daha sonra alıcı tarafta, veriler protokollerin bilgileri soyup hedef uygulamaya sağlam bir şekilde ulaşana kadar verileri işlediği her bir OSI katmanından dikey olarak geri geçer.</p>
+                <p>Yani özünde, her OSI katmanı ham verinin iletilebilmesi için daha fazla bağlam ekler; bu, bir mektubu zarfa koyup, postalamadan önce posta ücreti ve adres eklemek gibidir.</p>
+                <div style="text-align: center; margin: 20px 0;">
+                    <h2 id="content3">OSI MODEL</h2>
+                    <table style="border-collapse: collapse; width: 100%; max-width: 800px; margin: 0 auto;">
+                        <thead>
+                            <tr>
+                                <th style="border: 1px solid #ccc; padding: 10px; background-color: #f5f5f5;">Layer Number</th>
+                                <th style="border: 1px solid #ccc; padding: 10px; background-color: #f5f5f5;">Layer Description</th>
+                                <th style="border: 1px solid #ccc; padding: 10px; background-color: #f5f5f5;">Data Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background-color: #f3e5f5;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 7</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Application<br><span style="font-size: 0.9em; color: #666;">Network process to application</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Data</td>
+                            </tr>
+                            <tr style="background-color: #e8eaf6;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 6</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Presentation<br><span style="font-size: 0.9em; color: #666;">Data representation and encryption</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Data</td>
+                            </tr>
+                            <tr style="background-color: #ede7f6;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 5</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Session<br><span style="font-size: 0.9em; color: #666;">Interhost communication</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Data</td>
+                            </tr>
+                            <tr style="background-color: #d1c4e9;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 4</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Transport<br><span style="font-size: 0.9em; color: #666;">End-to-end connections and reliability</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Segments</td>
+                            </tr>
+                            <tr style="background-color: #bbdefb;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 3</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Network<br><span style="font-size: 0.9em; color: #666;">Path determination and IP (logical addressing)</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Packets</td>
+                            </tr>
+                            <tr style="background-color: #c8e6c9;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 2</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Data Link<br><span style="font-size: 0.9em; color: #666;">MAC and LLC (physical addressing)</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Frames</td>
+                            </tr>
+                            <tr style="background-color: #ffcdd2;">
+                                <td style="border: 1px solid #ccc; padding: 10px;">Layer 1</td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Physical<br><span style="font-size: 0.9em; color: #666;">Media, signal, and binary transmission</span></td>
+                                <td style="border: 1px solid #ccc; padding: 10px;">Bits</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Her katmanın basitleştirilmiş açıklaması şöyledir:</p>
+                <p><strong>1.Fiziksel katman:</strong> Bu temel katman, ham veri bitlerinin kablolar ve ağ kartları gibi ağ donanımlarına fiziksel iletimini ele alır. Protokoller, elektrik/optik sinyallemeyi ve arayüzleri tanımlar.</p>
+                <h5>2.Veri bağlantı katmanı: </h5><p> Ham bit akışını alır ve fiziksel adresler ekleyerek veri çerçevelerine böler. Protokoller iletim hatalarını algılar ve yeniden iletimleri işler.</p>
+               
+                <p><strong>3.Veri bağlantı katmanı:</strong> Mantıksal adresler ve yönlendirme ekleyerek veri paketlerinin mantıksal iletimini yönetir, böylece veri hedefe ulaşmak için ağ yolları boyunca atlar. Buradaki yaygın protokoller arasında IP ve ICMP bulunur.</p>
+                
+                <p><strong>4.Oturum katmanı:</strong> Cihazlar arasında oturum bağlantıları kurarak, erişim izinlerini doğrulayarak, oturumlar sırasında veri alışverişini yöneterek ve sonrasında özel protokoller aracılığıyla oturumları temiz bir şekilde kapatarak iletişim oturumlarını koordine eder.</p>
+        
+                <p><strong>5.Sunum katmanı:</strong> Veri biçimlendirme, şifreleme, sıkıştırma vb. işlemlerle veri alışverişini standartlaştırmak için çeviri protokolleri aracılığıyla verilerin uygulama katmanına hazırlanmasını sağlar.</p>
+                
+                <p><strong>6.Uygulama katmanı:</strong>HTTP ve FTP gibi yaygın uygulama protokolleri aracılığıyla dosya transferleri, e-postalar ve medya akışı da dahil olmak üzere yazılım süreçlerinin ve uygulamalarının veri alışverişine izin veren protokolleri içerir.
+                
+                <p><strong>7.Taşıma katmanı:</strong> Uçtan uca bağlantılar kurar ve hataları kontrol ederek ve gerektiğinde düşen paketleri yeniden ileterek güvenilir teslimatı garanti eder. TCP ve UDP'yi burada bulacaksınız.</p>
+                <p>Başka bir deyişle, ağ iletişimi, bir cihazdaki uygulamalardan diğer cihazın uygulamalarına güvenilir bir şekilde veri aktarmak için her OSI katmanına yerleştirilmiş protokollere dayanır.</p>
+
+                <h2 id="content4">Ağ protokolleri OSI katmanlarında nasıl çalışır?</h2>
+                <p>Artık OSI modelinin katmanlarını bildiğinize göre, belirli ağ protokollerinin her katmanda nasıl işlediğine dair bazı örnekler şunlardır:</p>
+                <h5><strong>Fiziksel katman ağ protokolleri</strong></h5>
+                <p>Yaygın fiziksel katman protokolleri, fiziksel olarak bağlı iki ağ düğümü arasında ham bit akışlarının iletilmesine yönelik standartları belirler.</p>
+                <h6 class="madde"><strong>&#8226; Ethernet Fiziksel Katmanı:</strong>Elektriksel sinyallemeyi, Cat 5 gibi kablolamayı ve fiber optik bağlantıları yönetir.</h6>
+                <h6 class="madde"><strong>&#8226; Wi-Fi Fiziksel Katman Standartları:</strong>Elektrik ve Elektronik Mühendisleri Enstitüsü <a href="https://en.wikipedia.org/wiki/IEEE_802.11" onclick="showOSIInfo()">(IEEE) 802.11 protokol standartları,</a> modülasyon şemalarıyla birlikte radyo frekansları üzerinden kablosuz iletimi kapsar.</h6>
+                <h5><strong>Veri bağlantı katmanı ağ protokolleri</strong></h5>
+                <p>Veri bağlantı katmanı, düğümden düğüme iletişimi yönetir ve senkronizasyon, hata denetimi, akış denetimi ve daha fazlasını gerçekleştiren protokoller aracılığıyla ham fiziksel iletimi düzenli, adresli çerçevelere dönüştürür.</p>
+                <h6 class="madde"><strong>&#8226; Ethernet Veri Bağlantı Protokolleri:</strong> IEEE 802.2 Mantıksal Bağlantı Denetimi (LLC) ve IEEE 802.3 Orta Erişim Denetimi (MAC), fiziksel adreslemeyi, çerçeve senkronizasyonunu ve hata tespitini birlikte ele alır.</h6>
+                <h6 class="madde"><strong>&#8226; Noktadan Noktaya Protokolü (PPP): </strong>Hata tespiti ve isteğe bağlı sıkıştırma ile veri paketlerini resmen kapsülleyerek düğümler arasında doğrudan seri veri bağlantıları kurulmasını sağlar. </h6>
+                <h5><strong>Ağ katmanı protokolleri </strong></h5>
+                <p>Ağ katmanı protokolleri, paketleri ara ağ aygıtları üzerinden bir veya daha fazla fiziksel bağlantı üzerinden hedeflerine yönlendirir ve iletir</p>
+                <h6 class="madde"><strong>&#8226; İnternet Protokolü (IP): </strong> IEEE 802.2 Mantıksal Bağlantı Denetimi (LLC) ve IEEE 802.3 Orta Erişim Denetimi (MAC), fiziksel adreslemeyi, çerçeve senkronizasyonunu ve hata tespitini birlikte ele alır.</h6>
+                <h6 class="madde"><strong>&#8226; <a href="https://www.auvik.com/franklyit/blog/what-is-an-arp-table/"> Çözümleme Protokolü</a> (ARP):</strong> IEEE 802.2 Mantıksal Bağlantı Denetimi (LLC) ve IEEE 802.3 Orta Erişim Denetimi (MAC), fiziksel adreslemeyi, çerçeve senkronizasyonunu ve hata tespitini birlikte ele alır.</h6>
+                <h6 class="madde"><strong>&#8226; İnternet Kontrol İletisi Protokolü (ICMP):</strong> IEEE 802.2 Mantıksal Bağlantı Denetimi (LLC) ve IEEE 802.3 Orta Erişim Denetimi (MAC), fiziksel adreslemeyi, çerçeve senkronizasyonunu ve hata tespitini birlikte ele alır.</h6>
+                <h5><strong>Taşıma katmanı protokolleri </strong></h5>
+                <p>Uçtan uca taşıma protokolleri, katmanlı hizmetler aracılığıyla iki ana bilgisayar arasında uygulama verilerinin güvenilir ve düzenli bir şekilde iletilmesini sağlar: </p>
+                <h6 class="madde"><strong>&#8226; İletim Kontrol Protokolü (TCP): </strong> Onay ve toplam kontrolleri kullanarak verilerin sıralı ve eksiksiz varışını doğrular ve sorunlar tespit edildiğinde yeniden iletimi ister. TCP tıkanıklık kontrol mekanizmaları iletim hızlarını düzenler.</h6>
+                <h6 class="madde"><strong>&#8226; Kullanıcı Datagram Protokolü (UDP): </strong>  Kesin teslimat garantileri olmadan kapsüllenmiş paketlerin daha basit, bağlantısız taşınmasını sağlar. Mesajların yayınlanması veya oyunlar ve medya akışı gibi zamana duyarlı amaçlar için kullanışlıdır.</h6>
+                <h5><strong>Oturum katmanı protokolleri </strong></h5>
+                <p>Oturum katmanı, ana bilgisayarların şu gibi öğeleri işleyen protokoller aracılığıyla güvenilir, düzenli değişimler için paylaşımlı durumlar oluşturmasına olanak tanır:</p>
+                <p class="madde">&#8226; Oturum kurma, canlı tutma ve sonlandırma</p>
+                <p class="madde">&#8226; Kimlik doğrulama ve yeniden bağlanma prosedürleri</p>
+                <p class="madde">&#8226; Tam veya yarı dubleks veri akışları için iletişim bölgeleri </p>
+                <p>Yaygın protokoller arasında Ağ Temel Giriş/Çıkış Sistemi (NetBIOS) veya Uzak Masaüstü Protokolü (RDP) bulunur.</p>
+                <h5><strong>Sunum katmanı protokolleri</strong></h5>
+                <p>Sunum katmanı, tekdüze veri değişimini sağlayan protokoller aracılığıyla veri biçimlendirme, şifreleme ve sıkıştırma işlemlerini gerçekleştirir:</p>
+                <p class="madde">&#8226; Güvenli Yuva Katmanı (SSL) ve Taşıma Katmanı Güvenliği (TLS) gibi şifreleme protokolleri, anahtar değişim mekanizmalarıyla birlikte sertifikalar ve dijital imzalar kullanarak uygulama verilerini şifrelenmiş yükler halinde şifreler.</p>
+                <p class="madde">&#8226; H.264 gibi video sıkıştırma protokolleri, akış bant genişliği kısıtlamaları için optimize edilmiş video kodlamasını standartlaştırır.</p>
+                <p class="madde">&#8226; GIF ve JPEG'den PNG'ye kadar değişen grafiksel görüntü formatları, dijital görüntü verilerini platformlar arasında eşit şekilde sunar.</p>
+                <h5><strong>SUygulama katmanı protokolleri</strong></h5>
+                <p>Üst katman uygulama protokolleri, ortak ağ uygulamaları ve hizmetleri de dahil olmak üzere, ağa bağlı yazılım süreçlerinin ve kullanıcıların iletişim kurmasını sağlar:</p>
+                <p class="madde">&#8226; Hiper Metin Aktarım Protokolü (HTTP), web sitelerini tarayıcılarda görüntülemek için TCP bağlantıları üzerinden istemci-sunucu tarzında HTML dosyaları gibi web kaynaklarını sunuculardan alır.</p>
+                <p class="madde">&#8226; Dosya Aktarım Protokolü (FTP), web içeriğini yüklemek için popüler olan, dosyaları TCP/IP ağı üzerinden ana bilgisayarlar arasında kopyalar. </p>
+                <p class="madde">&#8226; Basit Posta Aktarım Protokolü (SMTP), e-postaların hedef posta sunucusuna ulaşana kadar IP ağları üzerinden güvenilir bir şekilde gönderilmesini ve iletilmesini sağlar.  </p>
+                <p class="madde">&#8226; Oturum Başlatma Protokolü (SIP), gerçek zamanlı iletişimleri mümkün kılan kodlanmış ses veri paketi iletimi yoluyla ses üzerinden IP veya görüntülü görüşme oturumlarını kurar ve sonlandırır.</p>
+
+                <h2 id="content5">Ağ protokollerini kimler kullanır?</h2>
+                <p><a href="https://www.auvik.com/franklyit/blog/network-technician"> Ağ teknisyenleri</a> ve BT uzmanları yönetim, tasarım ve sorun giderme amaçlarıyla ağ protokolleriyle en yakın şekilde çalışırken, herhangi bir teknoloji biçimini kullanan hemen hemen herkes ağ uygulamalarına dokunacaktır .Başka bir deyişle, günlük temel bağlantılarımız için hepimiz ağ protokolü işlevselliğine güveniyoruz, bunlara şunlar dahildir:</p>
+                <p class="madde">&#8226; İnternet üzerinden temel veri iletim kanalları olarak çalışır  </p>
+                <p class="madde">&#8226; Her gün milyarlarca kişi tarafından kullanılan tarayıcılar, mobil cihazlar ve bilgisayarlar gibi sunucular ve istemciler arasında bilgi ileten e-posta, web siteleri ve uygulamaların temelinde </p>
+                <p class="madde">&#8226; Multimedya iletişim akışlarının güvenilir şekilde taşınmasıyla mobil ve konferans uygulamaları üzerinden gerçek zamanlı sesli ve görüntülü aramaların etkinleştirilmesi </p>
+                <p class="madde">&#8226; Bulut gibi veri değişimi ve depolama çözümleri için gerekli olan dosya indirme ve transferlerine izin vermek </p>
+                <p>Dolayısıyla, ortalama bir kullanıcı bir ağ protokolünün ne olduğu veya nasıl çalıştığı konusunda ayrıntılı bilgiye sahip olmasa da, bir ağ üzerinden veri alışverişinde bulunan herkes temelde perde arkasında sorunsuz bir protokol iletişimine güvenir.</p>
+                
+                <h2 id="content6">Ağ protokollerinin türleri</h2>
+                <p>Ele alınan iletişim sorumluluklarının geniş yelpazesi göz önüne alındığında, ağ protokolleri uzmanlaşmış işlevlere göre uyarlanmış farklı sınıflandırmalarda gelir. <a href="https://www.auvik.com/franklyit/blog/common-network-protocols/"> yaygın ağ protokolleri</a> aşağıdaki gibi kategorilere ayrılır.</p>
+                <h5><strong>İletişim protokolleri</strong></h5>
+                <p>İletişim protokolleri, ağ düğümleri arasında güvenilir veri iletimi için temelleri oluşturur ve verilerin gönderici ve alıcı arasında nasıl biçimlendirileceğini, adresleneceğini, yönlendirileceğini, sıralanacağını, doğrulanacağını ve yorumlanacağını yönetir. Örnekler arasında TCP/IP, FTP, UDP ve daha fazlası bulunur.</p>
+                <h5><strong>Ağ yönetim protokolleri </strong></h5>
+                <p>Uzmanlaşmış ağ yönetim protokolleri, ağ yöneticilerinin performansı izleyebilmesi, sorunları proaktif olarak keşfedebilmesi ve optimum ağ operasyonunu sürdürebilmesi için merkezi yapılandırma, izleme ve sorun gidermeye olanak tanır. SNMP ve ICMP gibi protokoller, durum verisi yoklaması, bildirimler ve operasyonel mesajlaşma yoluyla içgörüler sağlar.</p>
+                <h5><strong>Ağ güvenlik protokolleri</strong></h5>
+                <p>Güvenlik protokolleri, ağ kaynaklarını korumanın yanı sıra, veri aktarımı ve bekleme sırasında koruma sağlamak için şifreleme, erişim kısıtlamaları ve etkinlik izleme yoluyla ağ iletişimini ve altyapısını korur. Yaygın örnekler arasında IPsec, SSH, TLS, SSL ve güvenlik duvarı protokolleri bulunur.</p>
+
+                <h2 id="content7">Ağ protokollerinin güvenlik açıkları nelerdir?</h2>
+                <p>Ağ protokolleri evrensel bağlantıyı sağlarken, düzgün bir şekilde korunmadıklarında ağları risklere de açabilirler. Protokoller güvenlikten ziyade esas olarak kullanılabilirliğe ve performansa odaklandığından, kötü niyetli aktörlerin saldırılar yoluyla istismar ettiği içsel güvenlik açıkları taşırlar. Bunlar şunları içerir:</p>
+                <h6 class="madde"><strong>&#8226; Protokol istismarları:</strong>Güvenli veri alışverişini ihlal eden spesifikasyon veya uygulama zayıflıklarının keşfi. Örneğin, Heartbleed gibi kusurlar TLS protokol şifreleme uygulamalarındaki boşlukları suistimal etti.</h6>
+                <h6 class="madde"><strong>&#8226; Dinleme:</strong>İstemci ve sunucu arasında Telnet TCP bağlantısı üzerinden iletilen düz metin gibi şifrelenmemiş iletişimi açığa çıkaran güvenli olmayan protokolleri engellemek.</h6>
+                <h6 class="madde"><strong>&#8226; Sahtecilik:</strong> Protokol mesajlarındaki adres verilerini manipüle ederek güvenilir bir kaynağı taklit etmek, ağ güvenlik katmanlarını aşarak izinsiz erişime olanak tanır. </h6>
+                <h6 class="madde"><strong>&#8226; Hizmet Reddi (DoS):</strong>Sistemleri ping gibi protokol mesajlarıyla bombardımana tutmak, bilgi işlem kapasitesini aşırı yükler ve kaynakları tüketerek kullanılamaz hale getirir. </h6>
+                <h6 class="madde"><strong>&#8226; Protokol tünelleme: </strong>Kötü amaçlı yazılımlar ve komuta-kontrol iletişimi, izin verilen protokol trafiğinin içine gizlenerek güvenlik duvarlarını aşar ve bu sayede aldatma yoluyla tespit edilmekten kaçınır. </h6>
+                <p>Ağları sürekli olarak savunmak için protokollerin, ortaya çıktıkça güvenlik açıklarını gidermek için düzenli olarak güçlendirilmesi ve yamalanması gerekir. Ek olarak, protokol trafik modellerinin izlenmesi, iletişim protokollerini kötü amaçlı amaçlar için kullanmaya çalışan tehditlerin parmak izlerini ortaya çıkaran anormal kullanım davranışlarını tespit ederek bir koruma görevi görür. </p>
+
+                <h2 id="content8">Ağ protokolleri: Ortak dil aracılığıyla sorunsuz iletişimi mümkün kılıyor</h2>
+                <p> Ağ protokolleri temel olarak modern dijital bağlantıyı mümkün kılar. Güvenilir bir şekilde iletişim kurmak için standart kurallar oluşturarak milyarlarca cihazın her gün internet üzerinden veri alışverişinde bulunmasını sağlar. İster bir web sitesinde gezinin, ister bir e-posta gönderin veya dosya aktarın, bunu yapabilirsiniz çünkü ağ protokolleri bunu mümkün kılmak için arka planda çalışır. </p>
+                <p> İnsanlar çoğunlukla kullanıcıya dönük uygulamaları deneyimlerken, protokoller karmaşık küresel ağlar üzerinden cihazlar arasında başarılı veri teslimatını koordine eden makineleri çalıştırır. Tıpkı standartlaştırılmış gönderim prosedürlerinin postanın coğrafya veya dil engellerinden bağımsız olarak hedeflenen varış noktasına ulaşmasını sağlaması gibi, ağ protokolleri evrensel makineden makineye anlayışı yönetir.</p>
+                <p> Ağ mühendisleri, ağların nasıl çalıştığını yapılandıran yapı taşları olarak protokollerden yararlanırken, siber güvenlik analistleri güvenlik açıklarını azaltmak için bunları inceler. Ağ altyapısını optimize etmek, bu protokollerin etkili bir şekilde kullanılması için bu protokollerin gücüne dair sağlam bir kavrayış gerektirir.</p>
+                
+            </div>
+            <div class="col-lg-4">
+                <div class="content-headings">
+                    <h4>İçerik Başlıkları</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <a href="#content1">Ağ Protokolleri Nelerdir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content2">Ağ protokolleri nasıl çalışır?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content3">OSI MODEL Gösterimi</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content4">Ağ protokolleri OSI katmanlarında nasıl çalışır?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content5">Ağ protokollerini kimler kullanır?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content6">Ağ protokollerinin türleri</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content7">Ağ protokollerinin güvenlik açıkları nelerdir?</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content8">Ağ protokolleri: Ortak dil aracılığıyla sorunsuz iletişimi mümkün kılıyor</a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#content9">Standartlaştırılmış Ağ Protokollerinin Önemi</a>
+                        </li>
+                    </ul>
+                    <button class="toggle-button">
+                        ▼
+                    </button>
+                </div>
+
+                
+                <ul class="list-group">
+                    <h4>Çok Okunanlar</h4>
+                    <li class="list-group-item">
+                        <img src="assets/img/firewall-ne-ise-yariyor_protokolop.jpg" alt="Konu başlığı resmi">
+                        <a href="https://berqnet.com/blog/firewall-nedir">Firewall Nedir, Nasıl Çalışır?</a>
+                        
+                    </li>
+                    <li class="list-group-item">
+                        <img  src="assets/img/nfc.webp" alt="Konu başlığı resmi">
+                        <a href="https://mamadunyasi.com.tr/kediblog/nfc-nedir-gunluk-hayatimizda-nasil-kullanilir">NFC Nedir? Nasıl Çalışır? Kullanım Alanları Nelerdir?</a>
+                    </li>
+                    
+                    <li class="list-group-item">
+                        <img src="assets/img/dns.jpg" alt="Konu başlığı resmi">
+                        <a href="https://ofcskn.com/tr/dns-nedir-nasil-calisir">DNS Nedir? DNS Ayarları Değiştirme Rehberi</a>
+                    </li>
+                    <li class="list-group-item">
+                        <img src="assets/img/gelecegin-meslekleri.jpg" alt="Konu başlığı resmi">
+                        <a href="https://www.anadoluekspres.com.tr/haber/gelecegin-meslekleri-neler-53375r">Geleceğin Meslekleri Neler Olacak?</a>
+                    </li>
+                </ul>
+                
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+    <script src="aktif.js"></script>
+    <script src="form.js"></script>
+    <script src="yukleniyor.js"></script>
+
+
+    <!-- Footer Section -->
+     
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="subscribe-section text-center">
+                <h2 class="mb-3">Siber Güvenlik Bültenimize Hemen Abone Olun,</h2>
+                <p class="mb-3">En Son Gelişmelerden İlk Sizin Haberiniz Olsun</p>
+                <form class="subscribe-form d-flex justify-content-center">
+                    <input type="email" placeholder="E-Posta" required class="form-control w-50 me-2" />
+                    <button type="submit" class="btn btn-primary">Abone Ol</button>
+                </form>
+                <div id="responseMessage" class="mt-2"></div>
+            </div>
+    
+            <div class="footer-row row mt-5">
+                <div class="footer-column col-lg-3">
+                    <h3>Sayfa İçeriği</h3>
+                    <ul>
+                        <li><a href="#content1">Ağ Protokolleri Nelerdir?</a></li>
+                        <li><a href="#content2">Ağ protokolleri nasıl çalışır?</a></li>
+                        <li><a href="#content4">Ağ protokolleri OSI katmanlarında nasıl çalışır?</a></li>
+                        <li><a href="#content5">Ağ protokollerini kimler kullanır?</a></li>
+                        <li><a href="#content6">Ağ protokollerinin türleri</a></li>
+                        <li><a href="#content7">Ağ protokollerinin güvenlik açıkları nelerdir?</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Bilgilendirici Kaynaklar</h3>
+                    <ul>
+                        <li><a href="https://verimerkezi.blog/wp-content/uploads/1-1.jpg.webp">Veri Merkezi</a></li>
+                        <li><a href="https://example.com/bluetooth-nfc">Bluetooth ve NFC Güvenliği</a></li>
+                        <li><a href="https://example.com/kablosuz-ag-standartlari">Kablosuz Ağ Standartları</a></li>
+                        <li><a href="https://example.com/guvenli-kablosuz-erisim">Güvenli Kablosuz Erişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Güvenlik İpuçları</h3>
+                    <ul>
+                        <li><a href="https://example.com/sifreleme-teknikleri">Veri Şifreleme Teknikleri</a></li>
+                        <li><a href="https://example.com/vpn-kullanimi">VPN Kullanımı</a></li>
+                        <li><a href="https://example.com/veri-yedekleme">Veri Yedekleme ve Kurtarma</a></li>
+                        <li><a href="https://example.com/siber-egitim">Siber Güvenlik Eğitimi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column col-lg-3">
+                    <h3>Hakkımızda</h3>
+                    <ul>
+                        <li><a href="https://example.com/hakkimizda">Biz Kimiz?</a></li>
+                        <li><a href="https://example.com/iletisim">İletişim</a></li>
+                        <li><a href="https://example.com/sss">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="https://example.com/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+                    
+              
+                <!-- Bizi Takip Edin metni ve Sosyal Medya Bağlantıları -->
+                <div class="follow-us">
+                    <div class="social-media-icons">
+                        <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
+
